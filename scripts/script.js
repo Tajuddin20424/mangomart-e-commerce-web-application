@@ -1,4 +1,3 @@
-
 let cart = [];
 let isLoggedIn = false;
 
@@ -218,4 +217,3 @@ document.getElementById('shopNowScrollBtn').onclick = () => document.getElementB
 
 
 // new
-
